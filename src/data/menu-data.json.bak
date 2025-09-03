@@ -1,0 +1,2041 @@
+{
+  "restaurant": {
+    "name": "Arigato Sushi",
+    "location": "Sidi Maarouf, Casablanca",
+    "phone": "+212 522 58 94 60",
+    "address": "HCC4+7XR, Casablanca 20250, Maroc",
+    "status": "open"
+  },
+  "categories": [
+    { "id": "tout", "title": "Tout", "order": 0 },
+    { "id": "sushi-rolls", "title": "🍣 Sushi Rolls (Classic & Specials)", "order": 1 },
+    { "id": "fried-rolls", "title": "🍤 Fried Rolls", "order": 2 },
+    { "id": "nigiri-gunkan-sashimi", "title": "🍙 Nigiri, Gunkan & Sashimi", "order": 3 },
+    { "id": "specialty-handrolls", "title": "🌯 Specialty Hand Rolls & Bowls", "order": 4 },
+    { "id": "hot-dishes", "title": "🍲 Hot Dishes & Chef Specials", "order": 5 },
+    { "id": "tapas-starters", "title": "🥢 Tapas, Starters & Yakitori", "order": 6 },
+    { "id": "soups-salads", "title": "🥗 Soups & Salads", "order": 7 },
+    { "id": "bento-plateaux", "title": "🥡 Bento & Plateaux", "order": 8 },
+    { "id": "tacos", "title": "🌮 Tacos", "order": 9 },
+    { "id": "tartare", "title": "🥩 Tartare", "order": 10 },
+    { "id": "carpaccio", "title": "🥩 Carpaccio", "order": 11 },
+    { "id": "pizza-sushi-tataki", "title": "🔥 Pizza Sushi & Tataki", "order": 12 },
+    { "id": "plateaux", "title": "Plateaux", "order": 13 }
+  ],
+  "menuItems": [
+   
+    {
+      "id": "maki-saumon",
+      "name": "Maki Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 32,
+      "pieces": 6,
+      "description": "Maki au saumon frais",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-crevette",
+      "name": "Maki Crevette",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 30,
+      "pieces": 6,
+      "description": "Maki aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-surimi",
+      "name": "Maki Surimi",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 30,
+      "pieces": 6,
+      "description": "Maki au surimi",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-anguille",
+      "name": "Maki Anguille",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 32,
+      "pieces": 6,
+      "description": "Maki à l'anguille",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-concombre",
+      "name": "Maki Concombre",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 23,
+      "pieces": 6,
+      "description": "Maki végétarien au concombre",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-saumon-cuit",
+      "name": "Maki Saumon Cuit",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 30,
+      "pieces": 6,
+      "description": "Maki au saumon cuit",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-thon",
+      "name": "Maki Thon",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 30,
+      "pieces": 6,
+      "description": "Maki au thon frais",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-avocat",
+      "name": "Maki Avocat",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 24,
+      "pieces": 6,
+      "description": "Maki végétarien à l'avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-saumon-avocat",
+      "name": "Maki Saumon Avocat",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 32,
+      "pieces": 6,
+      "description": "Maki saumon et avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-saumon-cheese",
+      "name": "Maki Saumon Cheese",
+      "category": "sushi-rolls",
+      "subcategory": "Maki",
+      "price": 33,
+      "pieces": 6,
+      "description": "Maki saumon et fromage",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+  
+    {
+      "id": "california-cream-cheese",
+      "name": "California Cream Cheese",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 40,
+      "pieces": 4,
+      "description": "California roll au cream cheese",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-classique",
+      "name": "California Classique",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 33,
+      "pieces": 4,
+      "description": "California roll classique",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-eby-fry",
+      "name": "California Eby Fry",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 35,
+      "pieces": 4,
+      "description": "California roll aux crevettes frites",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-arc-en-ciel",
+      "name": "California Arc en Ciel",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 33,
+      "pieces": 4,
+      "description": "California roll arc-en-ciel",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-eby-tobiko",
+      "name": "California Eby Tobiko",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 35,
+      "pieces": 4,
+      "description": "California roll crevettes et tobiko",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-saumon-sesame",
+      "name": "California Saumon Sésame",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 33,
+      "pieces": 4,
+      "description": "California roll saumon et sésame",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-chicken-roll",
+      "name": "California Chicken Roll",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 35,
+      "pieces": 4,
+      "description": "California roll au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-crabe-avocado",
+      "name": "California Crabe Avocado",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 33,
+      "pieces": 4,
+      "description": "California roll crabe et avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-crunche-tanuci",
+      "name": "California Crunche Tanuci",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 35,
+      "pieces": 4,
+      "description": "California roll crunchy tanuci",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-thon-roll",
+      "name": "California Thon Roll",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 35,
+      "pieces": 4,
+      "description": "California roll au thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-pacifique",
+      "name": "California Pacifique",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 32,
+      "pieces": 4,
+      "description": "California roll pacifique",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-tiger",
+      "name": "California Tiger",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 40,
+      "pieces": 4,
+      "description": "California roll tiger",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "california-dragon-roll",
+      "name": "California Dragon Roll",
+      "category": "sushi-rolls",
+      "subcategory": "California Rolls",
+      "price": 37,
+      "pieces": 4,
+      "description": "California dragon roll",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "futomaki-samp-crevette",
+      "name": "SAMP Crevette",
+      "category": "sushi-rolls",
+      "subcategory": "Futomaki",
+      "price": 42,
+      "pieces": 5,
+      "description": "Futomaki SAMP aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "futomaki-samp-saumon",
+      "name": "SAMP Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Futomaki",
+      "price": 47,
+      "pieces": 5,
+      "description": "Futomaki SAMP au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "futomaki-samp-crabe",
+      "name": "SAMP Crabe",
+      "category": "sushi-rolls",
+      "subcategory": "Futomaki",
+      "price": 50,
+      "pieces": 5,
+      "description": "Futomaki SAMP au crabe",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "futomaki-samp-poulet",
+      "name": "SAMP Poulet",
+      "category": "sushi-rolls",
+      "subcategory": "Futomaki",
+      "price": 40,
+      "pieces": 5,
+      "description": "Futomaki SAMP au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "fresh-roll-saumon",
+      "name": "Fresh Roll Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Fresh Roll",
+      "price": 45,
+      "pieces": 6,
+      "description": "Fresh roll au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "fresh-roll-saumon-avocat",
+      "name": "Fresh Roll Saumon Avocat",
+      "category": "sushi-rolls",
+      "subcategory": "Fresh Roll",
+      "price": 40,
+      "pieces": 6,
+      "description": "Fresh roll saumon et avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "fresh-roll-crabe-ciboulette",
+      "name": "Fresh Roll Crabe Ciboulette",
+      "category": "sushi-rolls",
+      "subcategory": "Fresh Roll",
+      "price": 42,
+      "pieces": 6,
+      "description": "Fresh roll crabe et ciboulette",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "fresh-roll-crevette-tobiko",
+      "name": "Fresh Roll Crevette Tobiko",
+      "category": "sushi-rolls",
+      "subcategory": "Fresh Roll",
+      "price": 44,
+      "pieces": 6,
+      "description": "Fresh roll crevette et tobiko",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "blossom-saumon",
+      "name": "Blossom Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Blossom",
+      "price": 50,
+      "pieces": 4,
+      "description": "Blossom roll au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "blossom-thon",
+      "name": "Blossom Thon",
+      "category": "sushi-rolls",
+      "subcategory": "Blossom",
+      "price": 45,
+      "pieces": 4,
+      "description": "Blossom roll au thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "blossom-crabe",
+      "name": "Blossom Crabe",
+      "category": "sushi-rolls",
+      "subcategory": "Blossom",
+      "price": 47,
+      "pieces": 4,
+      "description": "Blossom roll au crabe",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "blossom-crevette",
+      "name": "Blossom Crevette",
+      "category": "sushi-rolls",
+      "subcategory": "Blossom",
+      "price": 45,
+      "pieces": 4,
+      "description": "Blossom roll aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "spring-roll-saumon",
+      "name": "Spring Roll Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Spring Roll",
+      "price": 55,
+      "pieces": 5,
+      "description": "Spring roll au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "spring-roll-poulet",
+      "name": "Spring Roll Poulet",
+      "category": "sushi-rolls",
+      "subcategory": "Spring Roll",
+      "price": 47,
+      "pieces": 5,
+      "description": "Spring roll au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "spring-roll-crevette",
+      "name": "Spring Roll Crevette",
+      "category": "sushi-rolls",
+      "subcategory": "Spring Roll",
+      "price": 45,
+      "pieces": 5,
+      "description": "Spring roll aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "spring-roll-thon",
+      "name": "Spring Roll Thon",
+      "category": "sushi-rolls",
+      "subcategory": "Spring Roll",
+      "price": 50,
+      "pieces": 5,
+      "description": "Spring roll au thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "spring-roll-alaska",
+      "name": "Spring Roll Alaska",
+      "category": "sushi-rolls",
+      "subcategory": "Spring Roll",
+      "price": 55,
+      "pieces": 5,
+      "description": "Spring roll Alaska",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "spring-roll-nagoya",
+      "name": "Spring Roll Nagoya",
+      "category": "sushi-rolls",
+      "subcategory": "Spring Roll",
+      "price": 50,
+      "pieces": 5,
+      "description": "Spring roll Nagoya",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "banbury-saumon-ciboulette",
+      "name": "Banbury Saumon Ciboulette",
+      "category": "sushi-rolls",
+      "subcategory": "Banbury Roll",
+      "price": 55,
+      "pieces": 4,
+      "description": "Banbury roll saumon et ciboulette",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "banbury-crevette-sesame",
+      "name": "Banbury Crevette Sésame",
+      "category": "sushi-rolls",
+      "subcategory": "Banbury Roll",
+      "price": 50,
+      "pieces": 4,
+      "description": "Banbury roll crevette et sésame",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "banbury-thon-tobiko",
+      "name": "Banbury Thon Tobiko",
+      "category": "sushi-rolls",
+      "subcategory": "Banbury Roll",
+      "price": 50,
+      "pieces": 4,
+      "description": "Banbury roll thon et tobiko",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "banbury-arigato",
+      "name": "Banbury Arigato",
+      "category": "sushi-rolls",
+      "subcategory": "Banbury Roll",
+      "price": 47,
+      "pieces": 4,
+      "description": "Banbury roll spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "signature-arigato",
+      "name": "Roll Signature Arigato",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 60,
+      "description": "Roll signature spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-dynamite",
+      "name": "Roll Signature Dynamite",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 65,
+      "description": "Roll signature dynamite",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-red-dragon",
+      "name": "Roll Signature Red Dragon",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature red dragon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-surf-turf",
+      "name": "Roll Signature Surf Turf",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 57,
+      "description": "Roll signature surf & turf",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-yuzu-roll",
+      "name": "Roll Signature Yuzu",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 60,
+      "description": "Roll signature au yuzu",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-wakame-saumon",
+      "name": "Roll Signature Wakame Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature wakame et saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-yakoza",
+      "name": "Roll Signature Yakoza",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature yakoza",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-umami",
+      "name": "Roll Signature Umami",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 57,
+      "description": "Roll signature umami",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-kani-roll",
+      "name": "Roll Signature Kani",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature kani",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-sunset-roll",
+      "name": "Roll Signature Sunset",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature sunset",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-lucky-roll",
+      "name": "Roll Signature Lucky",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 53,
+      "description": "Roll signature lucky",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-tokyo-roll",
+      "name": "Roll Signature Tokyo",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 45,
+      "description": "Roll signature Tokyo",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-majictik",
+      "name": "Roll Signature Majictik",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 50,
+      "description": "Roll signature majictik",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-ntzo",
+      "name": "Roll Signature Ntzo",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature ntzo",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-naruto",
+      "name": "Roll Signature Naruto",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature naruto",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-osaka",
+      "name": "Roll Signature Osaka",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature Osaka",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "signature-suprum",
+      "name": "Roll Signature Suprum",
+      "category": "sushi-rolls",
+      "subcategory": "Roll Signature",
+      "price": 55,
+      "description": "Roll signature suprum",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "tama-okinawa-saumon",
+      "name": "Tama Okinawa Saumon",
+      "category": "sushi-rolls",
+      "subcategory": "Tama Roll",
+      "price": 55,
+      "pieces": 4,
+      "description": "Tama roll Okinawa au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tama-okinawa-crevette",
+      "name": "Tama Okinawa Crevette",
+      "category": "sushi-rolls",
+      "subcategory": "Tama Roll",
+      "price": 50,
+      "pieces": 4,
+      "description": "Tama roll Okinawa aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "fry-ebi-fry",
+      "name": "Fry Ebi Fry",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 38,
+      "pieces": 6,
+      "description": "Roll frit aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "fry-spys",
+      "name": "Fry Spys",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 40,
+      "pieces": 6,
+      "description": "Roll frit spys",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "golden-fry",
+      "name": "Golden Fry",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 43,
+      "pieces": 6,
+      "description": "Roll frit doré",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "big-bang",
+      "name": "Big Bang",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 40,
+      "pieces": 6,
+      "description": "Roll frit big bang",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "fry-arigato",
+      "name": "Fry Arigato",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 42,
+      "pieces": 6,
+      "description": "Roll frit spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "fry-casablanca",
+      "name": "Fry Casablanca",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 43,
+      "pieces": 6,
+      "description": "Roll frit Casablanca",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "dragon-eye",
+      "name": "Dragon Eye",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 40,
+      "pieces": 6,
+      "description": "Roll frit dragon eye",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "crunche-saumon",
+      "name": "Crunche Saumon",
+      "category": "fried-rolls",
+      "subcategory": "Fry Roll",
+      "price": 40,
+      "pieces": 6,
+      "description": "Roll frit crunchy au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "aromaki-panee",
+      "name": "Aromaki Panée",
+      "category": "fried-rolls",
+      "subcategory": "Aromaki Fry",
+      "price": 49,
+      "pieces": 6,
+      "description": "Aromaki pané",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "crisp-crevette",
+      "name": "Crisp Crevette",
+      "category": "fried-rolls",
+      "subcategory": "Aromaki Fry",
+      "price": 45,
+      "pieces": 6,
+      "description": "Aromaki crisp aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "volcano",
+      "name": "Volcano",
+      "category": "fried-rolls",
+      "subcategory": "Maki Fry",
+      "price": 45,
+      "pieces": 6,
+      "description": "Maki frit volcano",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "king-salmon",
+      "name": "King Salmon",
+      "category": "fried-rolls",
+      "subcategory": "Maki Fry",
+      "price": 45,
+      "pieces": 6,
+      "description": "Maki frit king salmon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "maki-gratine",
+      "name": "Maki Gratiné",
+      "category": "fried-rolls",
+      "subcategory": "Maki Fry",
+      "price": 43,
+      "pieces": 6,
+      "description": "Maki gratiné",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "chesse-fish",
+      "name": "Cheese Fish",
+      "category": "fried-rolls",
+      "subcategory": "Maki Fry",
+      "price": 45,
+      "pieces": 6,
+      "description": "Maki frit cheese fish",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "nigiri-saumon",
+      "name": "Nigiri Saumon",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 30,
+      "pieces": 2,
+      "description": "Nigiri au saumon frais",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-saumon-avocat",
+      "name": "Nigiri Saumon Avocat",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 32,
+      "pieces": 2,
+      "description": "Nigiri saumon et avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-saumon-flashe",
+      "name": "Nigiri Saumon Flashé",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 32,
+      "pieces": 2,
+      "description": "Nigiri saumon flashé",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-crevette",
+      "name": "Nigiri Crevette",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 30,
+      "pieces": 2,
+      "description": "Nigiri aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-surimi",
+      "name": "Nigiri Surimi",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 28,
+      "pieces": 2,
+      "description": "Nigiri au surimi",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-unagi",
+      "name": "Nigiri Unagi",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 33,
+      "pieces": 2,
+      "description": "Nigiri à l'anguille",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-avocat",
+      "name": "Nigiri Avocat",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 25,
+      "pieces": 2,
+      "description": "Nigiri végétarien à l'avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nigiri-thon",
+      "name": "Nigiri Thon",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Nigiri",
+      "price": 30,
+      "pieces": 2,
+      "description": "Nigiri au thon frais",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "gunkan-saumon",
+      "name": "Gunkan Saumon",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Gunkan",
+      "price": 40,
+      "pieces": 2,
+      "description": "Gunkan au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "gunkan-thon",
+      "name": "Gunkan Thon",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Gunkan",
+      "price": 42,
+      "pieces": 2,
+      "description": "Gunkan au thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "gunkan-crabe",
+      "name": "Gunkan Crabe",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Gunkan",
+      "price": 40,
+      "pieces": 2,
+      "description": "Gunkan au crabe",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "gunkan-loup-bar",
+      "name": "Gunkan Loup Bar",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Gunkan",
+      "price": 42,
+      "pieces": 2,
+      "description": "Gunkan au loup de mer",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    {
+      "id": "sashimi-thon",
+      "name": "Sashimi Thon",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Sashimi",
+      "price": 50,
+      "pieces": 4,
+      "description": "Sashimi de thon frais",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "sashimi-saumon",
+      "name": "Sashimi Saumon",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Sashimi",
+      "price": 55,
+      "pieces": 4,
+      "description": "Sashimi de saumon frais",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "sashimi-loup-bar",
+      "name": "Sashimi Loup Bar",
+      "category": "nigiri-gunkan-sashimi",
+      "subcategory": "Sashimi",
+      "price": 50,
+      "pieces": 4,
+      "description": "Sashimi de loup de mer",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "temaki-saumon",
+      "name": "Temaki Saumon",
+      "category": "specialty-handrolls",
+      "subcategory": "Temaki",
+      "price": 45,
+      "pieces": 1,
+      "description": "Temaki au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "temaki-eby-fry",
+      "name": "Temaki Eby Fry",
+      "category": "specialty-handrolls",
+      "subcategory": "Temaki",
+      "price": 40,
+      "pieces": 1,
+      "description": "Temaki aux crevettes frites",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "temaki-crabe",
+      "name": "Temaki Crabe",
+      "category": "specialty-handrolls",
+      "subcategory": "Temaki",
+      "price": 44,
+      "pieces": 1,
+      "description": "Temaki au crabe",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "temaki-anguille",
+      "name": "Temaki Anguille",
+      "category": "specialty-handrolls",
+      "subcategory": "Temaki",
+      "price": 47,
+      "pieces": 1,
+      "description": "Temaki à l'anguille",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "temaki-thon",
+      "name": "Temaki Thon",
+      "category": "specialty-handrolls",
+      "subcategory": "Temaki",
+      "price": 40,
+      "pieces": 1,
+      "description": "Temaki au thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "chirashi-saumon-avocat",
+      "name": "Chirashi Saumon Avocat",
+      "category": "specialty-handrolls",
+      "subcategory": "Chirashi",
+      "price": 40,
+      "description": "Chirashi saumon et avocat",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "chirashi-thon-avocat-poireau",
+      "name": "Chirashi Thon Avocat Poireau",
+      "category": "specialty-handrolls",
+      "subcategory": "Chirashi",
+      "price": 35,
+      "description": "Chirashi thon, avocat et poireau",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "chirashi-mixte",
+      "name": "Chirashi Mixte",
+      "category": "specialty-handrolls",
+      "subcategory": "Chirashi",
+      "price": 50,
+      "description": "Chirashi mixte (crevette, saumon, avocat)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "poke-bowl-arigato",
+      "name": "Poke Bowl Arigato",
+      "category": "specialty-handrolls",
+      "subcategory": "Poke Bowl",
+      "price": 70,
+      "description": "Poke bowl spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "poke-bowl-saumon",
+      "name": "Poke Bowl Saumon",
+      "category": "specialty-handrolls",
+      "subcategory": "Poke Bowl",
+      "price": 60,
+      "description": "Poke bowl au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "poke-bowl-crevette",
+      "name": "Poke Bowl Crevette",
+      "category": "specialty-handrolls",
+      "subcategory": "Poke Bowl",
+      "price": 55,
+      "description": "Poke bowl aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "plats-sautes-arigato",
+      "name": "Plats Sautés Arigato",
+      "category": "hot-dishes",
+      "subcategory": "Plats Sautés",
+      "price": 80,
+      "description": "Plats sautés spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plats-sautes-gambas",
+      "name": "Plats Sautés Gambas",
+      "category": "hot-dishes",
+      "subcategory": "Plats Sautés",
+      "price": 70,
+      "description": "Plats sautés aux gambas",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plats-sautes-boeuf",
+      "name": "Plats Sautés Bœuf",
+      "category": "hot-dishes",
+      "subcategory": "Plats Sautés",
+      "price": 75,
+      "description": "Plats sautés au bœuf",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plats-sautes-fruit-de-mer",
+      "name": "Plats Sautés Fruit de Mer",
+      "category": "hot-dishes",
+      "subcategory": "Plats Sautés",
+      "price": 85,
+      "description": "Plats sautés aux fruits de mer",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plats-sautes-poulet",
+      "name": "Plats Sautés Poulet",
+      "category": "hot-dishes",
+      "subcategory": "Plats Sautés",
+      "price": 65,
+      "description": "Plats sautés au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "thai-poulet",
+      "name": "Thai Poulet",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 65,
+      "description": "Plat thaï au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-boeuf",
+      "name": "Thai Bœuf",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 75,
+      "description": "Plat thaï au bœuf",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-crevettes",
+      "name": "Thai Crevettes",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 70,
+      "description": "Plat thaï aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-arigato",
+      "name": "Thai Arigato",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 80,
+      "description": "Plat thaï spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-sweet-and-sour",
+      "name": "Thai Sweet and Sour",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 70,
+      "description": "Plat thaï aigre-doux",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-aux-gingembre",
+      "name": "Thai aux Gingembre",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 70,
+      "description": "Plat thaï au gingembre",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-curry-rouge-vert",
+      "name": "Thai Curry Rouge ou Vert",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 70,
+      "description": "Plat thaï curry rouge ou vert",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "thai-champignons",
+      "name": "Thai Champignons",
+      "category": "hot-dishes",
+      "subcategory": "Thai",
+      "price": 65,
+      "description": "Plat thaï aux champignons",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "marmite-thai",
+      "name": "Marmite de Chef Thai",
+      "category": "hot-dishes",
+      "subcategory": "Marmite de Chef",
+      "price": 85,
+      "description": "Marmite du chef thaï",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "wok-poulet",
+      "name": "Wok Poulet",
+      "category": "hot-dishes",
+      "subcategory": "Wok",
+      "price": 65,
+      "description": "Wok au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "wok-boeuf",
+      "name": "Wok Bœuf",
+      "category": "hot-dishes",
+      "subcategory": "Wok",
+      "price": 70,
+      "description": "Wok au bœuf",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "wok-gambas",
+      "name": "Wok Gambas",
+      "category": "hot-dishes",
+      "subcategory": "Wok",
+      "price": 65,
+      "description": "Wok aux gambas",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "wok-fruits-de-mer",
+      "name": "Wok Fruits de Mer",
+      "category": "hot-dishes",
+      "subcategory": "Wok",
+      "price": 75,
+      "description": "Wok aux fruits de mer",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "wok-vegetarien",
+      "name": "Wok Végétarien",
+      "category": "hot-dishes",
+      "subcategory": "Wok",
+      "price": 54,
+      "description": "Wok végétarien",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "wok-arigato",
+      "name": "Wok Arigato",
+      "category": "hot-dishes",
+      "subcategory": "Wok",
+      "price": 75,
+      "description": "Wok spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "riz-cantonnais-gambas",
+      "name": "Riz Cantonnais Gambas",
+      "category": "hot-dishes",
+      "subcategory": "Riz",
+      "price": 60,
+      "description": "Riz cantonnais aux gambas",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "riz-cantonnais-vegetarien",
+      "name": "Riz Cantonnais Végétarien",
+      "category": "hot-dishes",
+      "subcategory": "Riz",
+      "price": 42,
+      "description": "Riz cantonnais végétarien",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "riz-cantonnais-boeuf",
+      "name": "Riz Cantonnais Bœuf",
+      "category": "hot-dishes",
+      "subcategory": "Riz",
+      "price": 65,
+      "description": "Riz cantonnais au bœuf",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "riz-cantonnais-poulet",
+      "name": "Riz Cantonnais Poulet",
+      "category": "hot-dishes",
+      "subcategory": "Riz",
+      "price": 55,
+      "description": "Riz cantonnais au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "riz-nature",
+      "name": "Riz Nature",
+      "category": "hot-dishes",
+      "subcategory": "Riz",
+      "price": 20,
+      "description": "Riz nature",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "riz-vinaigre",
+      "name": "Riz Vinaigre",
+      "category": "hot-dishes",
+      "subcategory": "Riz",
+      "price": 25,
+      "description": "Riz au vinaigre",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "tapas-gourmet",
+      "name": "Tapas Gourmet",
+      "category": "tapas-starters",
+      "subcategory": "Tapas",
+      "price": 85,
+      "description": "Tapas gourmet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tapas-arigato",
+      "name": "Tapas Arigato",
+      "category": "tapas-starters",
+      "subcategory": "Tapas",
+      "price": 85,
+      "description": "Tapas spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tapas-louka",
+      "name": "Tapas Louka",
+      "category": "tapas-starters",
+      "subcategory": "Tapas",
+      "price": 80,
+      "description": "Tapas Louka",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "rouleau-printemps-poulet",
+      "name": "Rouleau Printemps Poulet",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 40,
+      "description": "Rouleau de printemps au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "rouleau-printemps-crevettes",
+      "name": "Rouleau Printemps Crevettes",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 45,
+      "description": "Rouleau de printemps aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "rouleau-printemps-vegetarien",
+      "name": "Rouleau Printemps Végétarien",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 35,
+      "description": "Rouleau de printemps végétarien",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tempura-crevette",
+      "name": "Tempura Crevette",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 50,
+      "pieces": 6,
+      "description": "Tempura de crevettes (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "kunafa-crevette",
+      "name": "Kunafa Crevette",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 55,
+      "pieces": 6,
+      "description": "Kunafa aux crevettes (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "dynamite-shrimp",
+      "name": "Dynamite Shrimp",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 49,
+      "pieces": 6,
+      "description": "Crevettes dynamite (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "saumon-sweet-and-sour",
+      "name": "Saumon Sweet and Sour",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 55,
+      "pieces": 10,
+      "description": "Saumon aigre-doux (10 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "poulet-sweet-and-sour",
+      "name": "Poulet Sweet and Sour",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 50,
+      "pieces": 10,
+      "description": "Poulet aigre-doux (10 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "croquettes-fromage",
+      "name": "Croquettes Fromage",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 40,
+      "pieces": 5,
+      "description": "Croquettes au fromage (5 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "croquettes-crevettes",
+      "name": "Croquettes Crevettes",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 45,
+      "pieces": 5,
+      "description": "Croquettes aux crevettes (5 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "croquettes-saumon",
+      "name": "Croquettes Saumon",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 50,
+      "pieces": 5,
+      "description": "Croquettes au saumon (5 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "gyoza-poulet",
+      "name": "Gyoza Poulet",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 55,
+      "pieces": 5,
+      "description": "Gyoza au poulet (5 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "gyoza-crevettes",
+      "name": "Gyoza Crevettes",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 55,
+      "pieces": 5,
+      "description": "Gyoza aux crevettes (5 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nems-vietnamienne-crevettes",
+      "name": "Nems Vietnamienne Crevettes",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 55,
+      "pieces": 6,
+      "description": "Nems vietnamiens aux crevettes (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "nems-vietnamienne-poulet",
+      "name": "Nems Vietnamienne Poulet",
+      "category": "tapas-starters",
+      "subcategory": "Starters",
+      "price": 50,
+      "pieces": 6,
+      "description": "Nems vietnamiens au poulet (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "brochettes-poulet",
+      "name": "Brochettes Poulet",
+      "category": "tapas-starters",
+      "subcategory": "Yakitori",
+      "price": 42,
+      "pieces": 2,
+      "description": "Brochettes de poulet (2 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "boeuf-au-fromage",
+      "name": "Bœuf au Fromage",
+      "category": "tapas-starters",
+      "subcategory": "Yakitori",
+      "price": 55,
+      "pieces": 2,
+      "description": "Brochettes bœuf au fromage (2 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "boeuf-fromage-pane",
+      "name": "Bœuf Fromage Pané",
+      "category": "tapas-starters",
+      "subcategory": "Yakitori",
+      "price": 50,
+      "pieces": 2,
+      "description": "Brochettes bœuf fromage pané (2 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "boulette-poulet",
+      "name": "Boulette Poulet",
+      "category": "tapas-starters",
+      "subcategory": "Yakitori",
+      "price": 40,
+      "pieces": 2,
+      "description": "Boulettes de poulet (2 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "yakitori-saumon",
+      "name": "Yakitori Saumon",
+      "category": "tapas-starters",
+      "subcategory": "Yakitori",
+      "price": 60,
+      "pieces": 2,
+      "description": "Brochettes de saumon (2 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "soupe-asiatique",
+      "name": "Soupe Asiatique",
+      "category": "soups-salads",
+      "subcategory": "Soups",
+      "price": 45,
+      "description": "Soupe asiatique",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "soupe-de-chef",
+      "name": "Soupe de Chef",
+      "category": "soups-salads",
+      "subcategory": "Soups",
+      "price": 50,
+      "description": "Soupe du chef",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "soupe-fruit-de-mer",
+      "name": "Soupe Fruit de Mer",
+      "category": "soups-salads",
+      "subcategory": "Soups",
+      "price": 55,
+      "description": "Soupe aux fruits de mer",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "soupe-thai",
+      "name": "Soupe Thai",
+      "category": "soups-salads",
+      "subcategory": "Soups",
+      "price": 50,
+      "description": "Soupe thaï",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "salade-vietnamienne",
+      "name": "Salade Vietnamienne",
+      "category": "soups-salads",
+      "subcategory": "Salads",
+      "price": 50,
+      "description": "Salade vietnamienne",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "salade-arigato",
+      "name": "Salade Arigato",
+      "category": "soups-salads",
+      "subcategory": "Salads",
+      "price": 65,
+      "description": "Salade spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "salade-thai",
+      "name": "Salade Thai",
+      "category": "soups-salads",
+      "subcategory": "Salads",
+      "price": 60,
+      "description": "Salade thaï",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "salade-wakame-normale",
+      "name": "Salade Wakamé Normale",
+      "category": "soups-salads",
+      "subcategory": "Salads",
+      "price": 45,
+      "description": "Salade wakamé normale",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "salade-wakame-speciale",
+      "name": "Salade Wakamé Spéciale",
+      "category": "soups-salads",
+      "subcategory": "Salads",
+      "price": 55,
+      "description": "Salade wakamé spéciale",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "bento-osaka",
+      "name": "Bento Osaka",
+      "category": "bento-plateaux",
+      "subcategory": "Bento",
+      "price": 115,
+      "description": "Bento Osaka",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "bento-hiroshima",
+      "name": "Bento Hiroshima",
+      "category": "bento-plateaux",
+      "subcategory": "Bento",
+      "price": 120,
+      "description": "Bento Hiroshima",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "bento-kyoto",
+      "name": "Bento Kyoto",
+      "category": "bento-plateaux",
+      "subcategory": "Bento",
+      "price": 125,
+      "description": "Bento Kyoto",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "bento-arigato",
+      "name": "Bento Arigato",
+      "category": "bento-plateaux",
+      "subcategory": "Bento",
+      "price": 130,
+      "description": "Bento spécialité Arigato",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "plateau-umami-36",
+      "name": "Plateau Umami 36 pcs",
+      "category": "bento-plateaux",
+      "subcategory": "Plateaux de Chef",
+      "price": 330,
+      "pieces": 36,
+      "description": "Plateau du chef Umami (36 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plateau-kaytan-48",
+      "name": "Plateau Kaytan 48 pcs",
+      "category": "bento-plateaux",
+      "subcategory": "Plateaux de Chef",
+      "price": 370,
+      "pieces": 48,
+      "description": "Plateau du chef Kaytan (48 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plateau-hokkaido-60",
+      "name": "Plateau Hokkaido 60 pcs",
+      "category": "bento-plateaux",
+      "subcategory": "Plateaux de Chef",
+      "price": 440,
+      "pieces": 60,
+      "description": "Plateau du chef Hokkaido (60 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plateau-arigato-72",
+      "name": "Plateau Arigato 72 pcs",
+      "category": "bento-plateaux",
+      "subcategory": "Plateaux de Chef",
+      "price": 490,
+      "pieces": 72,
+      "description": "Plateau du chef Arigato (72 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "plateau-nojiko-100",
+      "name": "Plateau Nojiko 100 pcs",
+      "category": "bento-plateaux",
+      "subcategory": "Plateaux de Chef",
+      "price": 590,
+      "pieces": 100,
+      "description": "Plateau du chef Nojiko (100 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "tacos-saumon",
+      "name": "Tacos Saumon",
+      "category": "tacos",
+      "price": 50,
+      "description": "Tacos au saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tacos-boeuf",
+      "name": "Tacos Bœuf",
+      "category": "tacos",
+      "price": 45,
+      "description": "Tacos au bœuf",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tacos-crevettes",
+      "name": "Tacos Crevettes",
+      "category": "tacos",
+      "price": 42,
+      "description": "Tacos aux crevettes",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tacos-poulet",
+      "name": "Tacos Poulet",
+      "category": "tacos",
+      "price": 40,
+      "description": "Tacos au poulet",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tacos-thon",
+      "name": "Tacos Thon",
+      "category": "tacos",
+      "price": 47,
+      "description": "Tacos au thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+  
+    {
+      "id": "tartare-saumon",
+      "name": "Tartare Saumon",
+      "category": "tartare",
+      "price": 50,
+      "description": "Tartare de saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tartare-crabe",
+      "name": "Tartare Crabe",
+      "category": "tartare",
+      "price": 50,
+      "description": "Tartare de crabe",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tartare-thon",
+      "name": "Tartare Thon",
+      "category": "tartare",
+      "price": 45,
+      "description": "Tartare de thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tartare-mixte",
+      "name": "Tartare Mixte",
+      "category": "tartare",
+      "price": 55,
+      "description": "Tartare mixte",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "carpaccio-saumon",
+      "name": "Carpaccio Saumon",
+      "category": "carpaccio",
+      "price": 65,
+      "description": "Carpaccio de saumon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "carpaccio-thon",
+      "name": "Carpaccio Thon",
+      "category": "carpaccio",
+      "price": 60,
+      "description": "Carpaccio de thon",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "carpaccio-loup-bar",
+      "name": "Carpaccio Loup Bar",
+      "category": "carpaccio",
+      "price": 50,
+      "description": "Carpaccio de loup de mer",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+   
+    {
+      "id": "pizza-sushi-saumon",
+      "name": "Pizza Sushi Saumon",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Pizza Sushi",
+      "price": 50,
+      "pieces": 6,
+      "description": "Pizza sushi au saumon (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "pizza-sushi-mozzarella",
+      "name": "Pizza Sushi Mozzarella",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Pizza Sushi",
+      "price": 55,
+      "pieces": 6,
+      "description": "Pizza sushi à la mozzarella (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "pizza-sushi-royal",
+      "name": "Pizza Sushi Royal",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Pizza Sushi",
+      "price": 50,
+      "pieces": 6,
+      "description": "Pizza sushi royal (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "pizza-sushi-exotique",
+      "name": "Pizza Sushi Exotique",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Pizza Sushi",
+      "price": 50,
+      "pieces": 6,
+      "description": "Pizza sushi exotique (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "pizza-sushi-arigato",
+      "name": "Pizza Sushi Arigato",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Pizza Sushi",
+      "price": 45,
+      "pieces": 6,
+      "description": "Pizza sushi spécialité Arigato (6 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+
+    
+    {
+      "id": "tataki-saumon",
+      "name": "Tataki Saumon",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Tataki",
+      "price": 65,
+      "pieces": 4,
+      "description": "Tataki de saumon (4 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "tataki-thon",
+      "name": "Tataki Thon",
+      "category": "pizza-sushi-tataki",
+      "subcategory": "Tataki",
+      "price": 55,
+      "pieces": 4,
+      "description": "Tataki de thon (4 pcs)",
+      "image": "/placeholder.svg?height=200&width=300"
+    }
+  ],
+  "plateaux": [
+    {
+      "id": "arigato-family",
+      "name": "Arigato Family",
+      "price": 300,
+      "pieces": 60,
+      "description": "Plateau familial avec une grande variété de sushi, maki et spécialités",
+      "includes": ["Maki variés", "California rolls", "Nigiri", "Spécialités maison"],
+      "image": "/images/plateaux/arigato-family.png"
+    },
+    {
+      "id": "crunchy",
+      "name": "Crunchy",
+      "price": 145,
+      "pieces": 24,
+      "description": "Plateau avec sushi crunchy et rolls tempura",
+      "includes": ["Rolls crunchy", "Tempura", "Maki sésame", "Sauces spéciales"],
+      "image": "/images/plateaux/crunchy.png"
+    },
+    {
+      "id": "aroma-ki-lovers",
+      "name": "Aroma Ki Lovers",
+      "price": 220,
+      "pieces": 32,
+      "description": "Plateau premium avec saumon, avocat et spécialités",
+      "includes": ["Saumon frais", "Avocat", "Rolls spéciaux", "Garniture"],
+      "image": "/images/plateaux/aroma-ki-lovers.png"
+    },
+    {
+      "id": "big-crunch",
+      "name": "Big Crunch",
+      "price": 235,
+      "pieces": 28,
+      "description": "Plateau avec tempura, rolls frits et spécialités croustillantes",
+      "includes": ["Tempura rolls", "Boulettes frites", "Sauces", "Garniture"],
+      "image": "/images/plateaux/big-crunch.png"
+    },
+    {
+      "id": "classique",
+      "name": "Classique",
+      "price": 105,
+      "pieces": 20,
+      "description": "Plateau classique avec maki traditionnels",
+      "includes": ["Maki saumon", "Maki thon", "Maki avocat", "Maki concombre"],
+      "image": "/images/plateaux/classique.png"
+    },
+    {
+      "id": "beauty-box",
+      "name": "Beauty Box",
+      "price": 230,
+      "pieces": 30,
+      "description": "Plateau élégant avec sashimi et rolls premium",
+      "includes": ["Sashimi", "Rolls premium", "Tempura", "Présentation soignée"],
+      "image": "/images/plateaux/beauty-box.png"
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "price": 235,
+      "pieces": 36,
+      "description": "Plateau coloré avec variété de rolls et spécialités",
+      "includes": ["Rolls colorés", "Maki mangue", "Spécialités", "Sauces"],
+      "image": "/images/plateaux/fantasy.png"
+    },
+    {
+      "id": "carnaval",
+      "name": "Carnaval",
+      "price": 135,
+      "pieces": 24,
+      "description": "Plateau festif avec sashimi et rolls variés",
+      "includes": ["Sashimi", "Rolls verts", "Tempura", "Gingembre"],
+      "image": "/images/plateaux/carnaval.png"
+    },
+    {
+      "id": "deluxe",
+      "name": "Deluxe",
+      "price": 210,
+      "pieces": 32,
+      "description": "Plateau deluxe avec rolls premium et spécialités",
+      "includes": ["Rolls premium", "Maki spéciaux", "Sauces", "Présentation élégante"],
+      "image": "/images/plateaux/deluxe.png"
+    },
+    {
+      "id": "california",
+      "name": "California",
+      "price": 120,
+      "pieces": 20,
+      "description": "Plateau California avec rolls classiques",
+      "includes": ["California rolls", "Maki sésame", "Avocat", "Surimi"],
+      "image": "/images/plateaux/california.png"
+    },
+    {
+      "id": "mori-box",
+      "name": "Mori Box",
+      "price": 155,
+      "pieces": 26,
+      "description": "Plateau élégant avec sashimi et rolls spéciaux",
+      "includes": ["Sashimi", "Rolls mangue", "Nigiri", "Garniture"],
+      "image": "/images/plateaux/mori-box.png"
+    },
+    {
+      "id": "naha",
+      "name": "Naha",
+      "price": 135,
+      "pieces": 28,
+      "description": "Plateau varié avec rolls colorés et spécialités",
+      "includes": ["Rolls colorés", "Tempura", "Maki variés", "Sauces"],
+      "image": "/images/plateaux/naha.png"
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "price": 135,
+      "pieces": 24,
+      "description": "Plateau artistique avec présentation bambou",
+      "includes": ["Présentation bambou", "Rolls variés", "Fleurs décoratives", "Sashimi"],
+      "image": "/images/plateaux/sakura.png"
+    },
+    {
+      "id": "kobe",
+      "name": "Kobe",
+      "price": 145,
+      "pieces": 32,
+      "description": "Plateau généreux avec grande variété de sushi",
+      "includes": ["Grande variété", "Rolls spéciaux", "Nigiri", "Garniture"],
+      "image": "/images/plateaux/kobe.png"
+    },
+    {
+      "id": "nakata",
+      "name": "Nakata",
+      "price": 205,
+      "pieces": 28,
+      "description": "Plateau premium avec rolls signature et nigiri",
+      "includes": ["Rolls signature", "Nigiri premium", "Sauces spéciales", "Présentation soignée"],
+      "image": "/images/plateaux/nakata.png"
+    }
+  ]
+}
+

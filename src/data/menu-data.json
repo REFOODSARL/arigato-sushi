@@ -1,0 +1,165 @@
+{
+  "restaurant": {
+    "name": "Arigato Sushi",
+    "location": "Sidi Maarouf, Casablanca",
+    "phone": "+212 522 58 94 60",
+    "address": "HCC4+7XR, Casablanca 20250, Maroc",
+    "status": "open"
+  },
+  "categories": [
+    { "id": "tout", "title": "Tout", "order": 0 },
+    { "id": "sushi-rolls", "title": "🍣 Sushi Rolls (Classic & Specials)", "order": 1 },
+    { "id": "fried-rolls", "title": "🍤 Fried Rolls", "order": 2 },
+    { "id": "nigiri-gunkan-sashimi", "title": "🍙 Nigiri, Gunkan & Sashimi", "order": 3 },
+    { "id": "specialty-handrolls", "title": "🌯 Specialty Hand Rolls & Bowls", "order": 4 },
+    { "id": "hot-dishes", "title": "🍲 Hot Dishes & Chef Specials", "order": 5 },
+    { "id": "tapas-starters", "title": "🥢 Tapas, Starters & Yakitori", "order": 6 },
+    { "id": "soups-salads", "title": "🥗 Soups & Salads", "order": 7 },
+    { "id": "bento-plateaux", "title": "🥡 Bento & Plateaux", "order": 8 },
+    { "id": "tacos", "title": "🌮 Tacos", "order": 9 },
+    { "id": "tartare", "title": "🥩 Tartare", "order": 10 },
+    { "id": "carpaccio", "title": "🥩 Carpaccio", "order": 11 },
+    { "id": "pizza-sushi-tataki", "title": "🔥 Pizza Sushi & Tataki", "order": 12 },
+    { "id": "plateaux", "title": "Plateaux", "order": 13 }
+  ],
+  "menuItems": [
+   
+  ],
+  "plateaux": [
+    {
+      "id": "arigato-family",
+      "name": "Arigato Family",
+      "price": 300,
+      "pieces": 74,
+      "description": "Grand plateau familial selon le menu PDF",
+      "includes": ["Nagoya (5 pcs)", "Alaska (5 pcs)", "Crème Cheese (8 pcs)", "Classique (4 pcs)", "Eby Fry (4 pcs)", "Maki Saumon (6 pcs)", "Maki Surimi (6 pcs)", "Aromaki Saumon (6 pcs)", "Eby Fry Roll (12 pcs)", "Saumon Fry (12 pcs)", "Pizza Saumon (8 pcs)"],
+      "image": "/images/plateaux/arigato-family.png"
+    },
+    {
+      "id": "crunchy",
+      "name": "Crunchy",
+      "price": 145,
+      "pieces": 30,
+      "description": "Assortiment Crunchy 30 pièces",
+      "includes": ["Fry Eby Fry (6 pcs)", "Fry Spys (6 pcs)", "Pizza Mozzarella (6 pcs)", "Volcano (6 pcs)", "Big Bang (6 pcs)"],
+      "image": "/images/plateaux/crunchy.png"
+    },
+    {
+      "id": "aromaki-lovers",
+      "name": "Aromaki Lovers",
+      "price": 220,
+      "pieces": 30,
+      "description": "Sélection Aromaki Lovers 30 pièces",
+      "includes": ["Aromaki Saumon (6 pcs)", "Aromaki Crevette (6 pcs)", "Blossom Crevette (6 pcs)", "Aromaki Exotique (6 pcs)", "Aromaki Panée (6 pcs)"],
+      "image": "/images/plateaux/aroma-ki-lovers.png"
+    },
+    {
+      "id": "big-crunch",
+      "name": "Big Crunch",
+      "price": 235,
+      "pieces": 48,
+      "description": "Assortiment Big Crunch 44 pièces",
+      "includes": ["Eby Fry (12 pcs)", "Crunch Saumon (6 pcs)", "Crunch Roll (6 pcs)", "Casablanca (6 pcs)", "Pizza Saumon (8 pcs)", "Aromaki Pané (6 pcs)"],
+      "image": "/images/plateaux/big-crunch.png"
+    },
+    {
+      "id": "classique",
+      "name": "Classique",
+      "price": 105,
+      "pieces": 16,
+      "description": "Sélection classique 16 pièces",
+      "includes": ["Eby Fry (4 pcs)", "Saumon Cuit (4 pcs)", "Crème Cheese (4 pcs)", "California (4 pcs)"],
+      "image": "/images/plateaux/classique.png"
+    },
+    {
+      "id": "beauty-box",
+      "name": "Beauty Box",
+      "price": 230,
+      "pieces": 38,
+      "description": "Assortiment Beauty Box 38 pièces",
+      "includes": ["Alaska (5 pcs)", "Tiger (4 pcs)", "Aromaki Saumon (6 pcs)", "Aromaki Pané (6 pcs)", "Pizza Exotique (6 pcs)"],
+      "image": "/images/plateaux/beauty-box.png"
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "price": 235,
+      "pieces": 62,
+      "description": "Assortiment Fantasy 62 pièces",
+      "includes": ["Nagoya (5 pcs)", "Alaska (5 pcs)", "Crème Cheese (8 pcs)", "Classique (4 pcs)", "Eby Fry (4 pcs)", "Maki Saumon (6 pcs)", "Maki Surimi (6 pcs)", "Crunch Surimi (12 pcs)", "Eby Fry Roll (12 pcs)"],
+      "image": "/images/plateaux/fantasy.png"
+    },
+    {
+      "id": "carnaval",
+      "name": "Carnaval",
+      "price": 135,
+      "pieces": 32,
+      "description": "Assortiment Carnaval 32 pièces",
+      "includes": ["Nagoya (5 pcs)", "Alaska (5 pcs)", "Eby Fry (4 pcs)", "Maki Saumon (6 pcs)", "Crunch Saumon (6 pcs)", "Crunch Surimi (6 pcs)"],
+      "image": "/images/plateaux/carnaval.png"
+    },
+    {
+      "id": "deluxe",
+      "name": "Deluxe",
+      "price": 210,
+      "pieces": 36,
+      "description": "Assortiment Deluxe 32 pièces",
+      "includes": ["Okinawa Crevette (4 pcs)", "Nagoya (5 pcs)", "Alaska (5 pcs)", "Fry Eby Fry (6 pcs)", "Crème Cheese (4 pcs)", "Eby Fry (4 pcs)", "Crabe Avocado (4 pcs)", "Thon Roll (4 pcs)"],
+      "image": "/images/plateaux/deluxe.png"
+    },
+    {
+      "id": "california",
+      "name": "California",
+      "price": 120,
+      "pieces": 22,
+      "description": "Assortiment California 22 pièces",
+      "includes": ["Chicken Roll (4 pcs)", "Tiger (4 pcs)", "Pacifique (4 pcs)", "Golden Fry (6 pcs)", "Saumon Sésame (4 pcs)"],
+      "image": "/images/plateaux/california.png"
+    },
+    {
+      "id": "mori-box",
+      "name": "Mori Box",
+      "price": 155,
+      "pieces": 30,
+      "description": "Assortiment Mori Box 32 pièces",
+      "includes": ["Nogoya (5 pcs)", "Alaska (5 pcs)", "Eby Tobiko (4 pcs)", "Nigiri Saumon (2 pcs)", "Pizza Saumon (8 pcs)"],
+      "image": "/images/plateaux/mori-box.png"
+    },
+    {
+      "id": "naha",
+      "name": "Naha",
+      "price": 135,
+      "pieces": 36,
+      "description": "Assortiment Naha 36 pièces",
+      "includes": ["Nagoya (5 pcs)", "Aromaki Panée (6 pcs)", "Aromaki Tempura (6 pcs)", "Tiger (4 pcs)", "Golden Fry (6 pcs)", "Saumon Cuit (4 pcs)", "Sampa Poulet (5 pcs)"],
+      "image": "/images/plateaux/naha.png"
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "price": 135,
+      "pieces": 32,
+      "description": "Assortiment Sakura 32 pièces",
+      "includes": ["Nagoya (5 pcs)", "Alaska (5 pcs)", "Eby Fry (4 pcs)", "Maki Gratiné (6 pcs)", "Crunch Saumon (6 pcs)", "Nigiri Saumon (2 pcs)", "Classique (4 pcs)"],
+      "image": "/images/plateaux/sakura.png"
+    },
+    {
+      "id": "kobe",
+      "name": "Kobe",
+      "price": 250,
+      "pieces": 62,
+      "description": "Assortiment Kobe 62 pièces",
+      "includes": ["Nagoya (5 pcs)", "Alaska (5 pcs)", "Eby Fry (4 pcs)", "Crème Cheese (4 pcs)", "Saumon Cuit (4 pcs)", "Classique (4 pcs)", "Fry Spys (6 pcs)", "Fry Eby Fry (6 pcs)", "Maki Gratiné (6 pcs)", "Volcano (6 pcs)", "Maki Saumon (6 pcs)", "Nigiri (6 pcs)"],
+      "image": "/images/plateaux/kobe.png"
+    },
+    {
+      "id": "nakata",
+      "name": "Nakata",
+      "price": 205,
+      "pieces": 40,
+      "description": "Assortiment Nakata (pièces selon menu PDF)",
+      "includes": ["Eby Tobiko (4 pcs)", "Aromaki Saumon (6 pcs)", "Nagoya (5 pcs)", "Alaska (6 pcs)", "Maki Surimi (6 pcs)", "Crunch Saumon (6 pcs)", "Pizza Mozzarella (8 pcs)", "Nigiri Crevette (2 pcs)"],
+      "image": "/images/plateaux/nakata.png"
+    }
+  ]
+}
